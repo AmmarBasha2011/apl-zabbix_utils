@@ -1,20 +1,20 @@
 {
-  "name": "zabbix_utils",
-  "package": "zabbix_utils",
-  "version": "1.0.0",
-  "title": "مكتبة zabbix_utils — مكتبة zabbix_utils للغة APL للغة APL",
-  "description": "مكتبة zabbix_utils للغة APL. كلمات عربية للغة APL تلف حزمة zabbix_utils.",
-  "entry": "zabbix_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "zabbix_utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "zabbix_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-zabbix_utils"
+ "name": "zabbix_utils",
+ "package": "zabbix_utils",
+ "version": "1.0.0",
+ "title": "مكتبة zabbix_utils للغة APL",
+ "description": "مكتبة zabbix_utils للغة APL. كلمات عربية للغة APL تلف حزمة zabbix_utils.",
+ "entry": "zabbix_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "zabbix_utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "zabbix_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-zabbix_utils"
 }
