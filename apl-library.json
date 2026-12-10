@@ -3,7 +3,7 @@
  "package": "zabbix_utils",
  "version": "1.0.0",
  "title": "مكتبة zabbix_utils للغة APL",
- "description": "مكتبة zabbix_utils للغة APL. كلمات عربية للغة APL تلف حزمة zabbix_utils.",
+ "description": "التعامل مع Zabbix عبر واجهتها ووكلائها بأسماء عربية: الإرسال والاستعلام.",
  "entry": "zabbix_utils_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
